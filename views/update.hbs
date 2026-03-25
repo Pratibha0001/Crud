@@ -1,0 +1,70 @@
+{{>header}}
+
+{{>navbar}}
+<div class="container my-3">
+
+  <h5 class="bg-secondary text-center p-2 text-light">Update Employee Record</h5>
+  <form action="/update/{{data._id}}" method="post">
+    <div class="row">
+      <div class="col-md-12 mb-3">
+        <label>Name*</label>
+        <input name="name" type="text" value="{{data.name}}" placeholder="Enter the name" class="form-control {{#if errorMessage.name }}border-danger{{else}}border-secondary{{/if}}">
+        {{#if errorMessage.name}}
+        <p class="text-danger">{{errorMessage.name}}</p>
+
+        {{/if}}
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <label>Email*</label>
+        <input name="email" type="email" value="{{data.email}}" placeholder="Enter the Email" class="form-control {{#if errorMessage.email }}border-danger{{else}}border-secondary{{/if}}">
+        {{#if errorMessage.email}}
+        <p class="text-danger">{{errorMessage.email}}</p>
+
+        {{/if}}
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <label>Phone Number*</label>
+        <input name="phone" type="text" value="{{data.phone}}" placeholder="Enter the phone no." class="form-control {{#if errorMessage.phone }}border-danger{{else}}border-secondary{{/if}}">
+        {{#if errorMessage.phone}}
+        <p class="text-danger">{{errorMessage.phone}}</p>
+
+        {{/if}}
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <label>Dsg*</label>
+        <input name="dsg" type="text" value="{{data.dsg}}" placeholder="Enter the dsg" class="form-control {{#if errorMessage.dsg }}border-danger{{else}}border-secondary{{/if}}">
+        {{#if errorMessage.dsg}}
+        <p class="text-danger">{{errorMessage.dsg}}</p>
+
+        {{/if}}
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <label>Salary*</label>
+        <input name="salary" type="text" value="{{data.salary}}" placeholder="Enter the salary" class="form-control {{#if errorMessage.salary }}border-danger{{else}}border-secondary{{/if}} ">
+        {{#if errorMessage.salary}}
+        <p class="text-danger">{{errorMessage.salary}}</p>
+
+        {{/if}}
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <label>City Name*</label>
+        <input name="city" type="text" value="{{data.city}}" placeholder="Enter the city name" class="form-control border-secondary">
+    </div>
+    <div class="col-md-6 mb-3">
+        <label>State Name*</label>
+        <input name="state" type="text" value="{{data.state}}" placeholder="Enter the State name" class="form-control border-secondary">
+    </div>
+    <div class="col-12 mb-3">
+      <button type="submit" class="btn btn-secondary w-100">Submit</button>
+    </div>
+    </div>
+
+  </form>
+</div>
+
+{{>footer}}

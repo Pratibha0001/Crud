@@ -1,0 +1,43 @@
+{{>header}}
+
+{{>navbar}}
+
+<div class="container mt-3">
+  <h5 class="bg-secondary text-center p-2 text-light">Employee Data</h5>
+  <div class="table-responsive">
+    <table class="table table-border display" id="Table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Phone</th>
+          <th>Dsg</th>
+          <th>Salary</th>
+          <th>City</th>
+          <th>State</th>
+          <th>Edit</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody>
+        {{#each data}}
+        <tr>
+          <th>{{_id}}</th>
+          <th>{{name}}</th>
+          <th>{{email}}</th>
+          <th>{{phone}}</th>
+          <th>{{dsg}}</th>
+          <th>{{salary}}</th>
+          <th>{{city}}</th>
+          <th>{{state}}</th>
+          <th><a href="/edit/{{_id}}" class="btn btn-secondary"><i class="bi bi-pencil"></i></a></th>
+          <th><a href="/delete/{{_id}}" class="btn btn-danger"><i class="bi bi-x"></i></a></th>
+        </tr>
+        {{/each}}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+{{>footer}}

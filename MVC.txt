@@ -1,0 +1,17 @@
+MVC stand for (Model View Controller) it is a software architectural pattern  used to organise application code in a clean  structure and maintainable way.
+MVC helps to seprate business logic ,datahandling and user interface. Which makes large application easier to develop , debugg, scale. Insteed of writing all logic in a single file MVC devides responsiblities into three indipendent layers the model , the view, the Controller.
+
+-----MODEL LAYER-----------
+It is responsible for handling data and bussiness logic. It define how data is store retrive and manuplated in the database. 
+
+------THE VIEW LAYER-
+The view layer is the responsible for the UI of the application in express based applications vies are offen created using template engine such as EJS , pug or handlebars.
+The view layes is responsible only for displaying data and should not cointain business logic.
+Controller send processed data to the vies and then viws render that data into html,
+
+----THE CONTROLLER---
+The Controller acts as a bridge between the model and the view . Controller receve http request from the clint through express route process rhe request logic , Intract the model to fetch or update data and finally send a response.
+This respomse maybe a render a viw or a json object.
+
+--------------ODM(Object Data Modeling)----
+ODM is a programming technique used to intract with document based databases like mongodb in an object oriented way . IN node.js application ODM provide a structured and organized approach to work with database document by representing them as javascript object insted of writing row database query.
